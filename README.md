@@ -71,3 +71,9 @@ Toca el ícono de ajustes (**`Editar Controles`**) en la barra superior o dentro
 - **Botones:**
   - Remapea cualquier botón del mando, agrega dobles asignaciones y configura **Max %**, **Umbral %** y **Turbo**.
 - Toca **`Guardar en ESP32`** para guardar los cambios de forma permanente.
+
+---
+
+## Acerca del desarrollo
+
+Esta aplicación y las modificaciones sobre el firmware BlueRetro fueron desarrolladas en estilo **vibecoded con Gemini** (Google). Si encuentras algún error o tienes sugerencias, puedes reportarlo en los Issues del repositorio.

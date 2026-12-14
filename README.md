@@ -1,6 +1,6 @@
-# BlueRetro Control — Descargas Oficiales (APK Android)
+# HiZBlue - BlueRetro Control
 
-Repositorio público de **Releases (APK)** para la aplicación **BlueRetro Control** (Android), diseñada para controlar, editar y flashear adaptadores **BlueRetro HW1 (ESP32)** directamente desde tu teléfono.
+Repositorio público de **Releases (APK)** para la aplicación ** HiZBlue - BlueRetro Control**, diseñada para controlar, editar y flashear adaptadores **BlueRetro HW1 (ESP32)** directamente desde tu teléfono.
 
 ### Descargar la última versión
 ➡️ **[Ir a la última versión (Releases)](https://github.com/yinxo16/Blueretro_releases/releases/latest)**
@@ -76,4 +76,4 @@ Toca el ícono de ajustes (**`Editar Controles`**) en la barra superior o dentro
 
 ## Acerca del desarrollo
 
-Esta aplicación y las modificaciones sobre el firmware BlueRetro fueron desarrolladas en estilo **vibecoded con Gemini** (Google). Si encuentras algún error o tienes sugerencias, puedes reportarlo en los Issues del repositorio.
+Esta aplicación y las modificaciones sobre el firmware BlueRetro fueron desarrolladas usando IA **Gemini**. Si encuentras algún error o tienes sugerencias, puedes reportarlo en los Issues del repositorio.
